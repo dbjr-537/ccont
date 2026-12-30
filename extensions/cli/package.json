@@ -110,7 +110,7 @@
     "ignore-walk": "^7.0.0",
     "ink": "^6.1.0",
     "ink-testing-library": "^4.0.0",
-    "jsdom": "^26.1.0",
+    "jsdom": "^31.3.0",
     "jszip": "^3.10.1",
     "lowlight": "^3.3.0",
     "minimatch": "^10.0.3",
